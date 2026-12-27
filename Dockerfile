@@ -1,4 +1,4 @@
-FROM ghcr.io/appleboy/drone-telegram:1.5.3
+FROM ghcr.io/appleboy/drone-telegram:1.5.4
 
 COPY entrypoint.sh /entrypoint.sh
 
